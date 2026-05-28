@@ -18,7 +18,7 @@ El código fuente se encuentra organizado de forma limpia dentro del directorio 
 * **Maven** (Gestor de dependencias del proyecto)
 * **JUnit 5** (Framework utilizado para las pruebas unitarias)
 
-## 🧪 Pruebas Unitarias
+##  Pruebas Unitarias
 
 El sistema cuenta con una suite de pruebas para validar la estabilidad de la lógica.
 
