@@ -1,0 +1,13 @@
+/workspaces/POO-ContenidoAudiovisual/src/logica/AudioVisualControlador.java
+/workspaces/POO-ContenidoAudiovisual/src/logica/ControlManejadorArchivos.java
+/workspaces/POO-ContenidoAudiovisual/src/logica/ManejadorArchivosCSV.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Actor.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/ContenidoAudiovisual.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/DirectoDeTwitch.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Documental.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Investigador.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Pelicula.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Podcast.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/SerieDeTV.java
+/workspaces/POO-ContenidoAudiovisual/src/modelo/Temporada.java
+/workspaces/POO-ContenidoAudiovisual/src/principal/Main.java
